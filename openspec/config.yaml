@@ -1,0 +1,24 @@
+schema: spec-driven
+
+context: |
+  项目：企业数字员工（coworker）——面向生产的 Agentic 工作平台，不是「只接 ERP 的聊天框」。
+  差异化（相对通用 Copilot / 单助手）：① 多角色数字员工编组（Crew）：顺序/层级流程、委派与组内协作，类 CrewAI 的多 Agent 编排，但绑定企业工具与策略；② MCP 优先的统一工具平面：多 MCP Server、稳定 tool_id、与 Policy/审计一致；③ 动态编排：Intent / Planner / Executor / Re-plan，跨 CRM/OA/QMS/WMS/财务/工单/IM/知识库 等域链式办事；④ 治理内建：权限、审计、HITL、护栏、可追溯，满足「事实从系统来、动作可问责」。
+  集成范围：不限 ERP；含 CRM、OA、QMS、WMS、财务、ITSM、IM、门户、知识库、Webhook/API 等；ERP 仅为连接器家族之一。
+  体验与运维：长任务可流式反馈、请求与调用可关联追踪；LLM 网关支持多厂商路由与按任务类型调参。
+  开源与生态：对标 OpenClaw 类项目的「易装、可扩展、社区制品、可自托管」——在企服场景叠加治理；开放互操作（MCP 为主、可选 A2A）、OTel 导出、有界工具加载与社区评测门禁（见 `open-ecosystem-and-interop`）。
+  联邦与可观测细化：A2A 对等注册、任务信封与密钥隔离（`a2a-federation`）；OTel 命名空间、属性、coworker.* 指标与 W3C 传播（`telemetry-semantic-conventions`）。
+  启动开发：控制面 HTTP 与 JSON 合同（`http-control-api`、`json-domain-contracts`）、运行时配置（`runtime-configuration`）、阶段划分（`delivery-phases-mvp`）为编码与拆 task 的优先输入；P0 以**单机可部署可玩**为目标（见 `delivery-phases-mvp`），复杂集群与生产级 HA 非 MVP 必选项。
+  仓库布局：`openspec/` 为规范真源，P0 宿主代码当前在 `server/`（见 `repository-layout`）。
+  质量门禁：契约测试、HTTP 冒烟、MCP mock 与合并策略见 `testing-and-ci`。
+  GitHub 公开仓库：根文件与 PR 模板见 `github-open-source`。
+  本仓库以 OpenSpec 为事实来源，实现经变更提案与 tasks 驱动。
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours

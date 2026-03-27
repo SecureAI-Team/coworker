@@ -1,0 +1,186 @@
+﻿{
+  "items": [
+    {
+      "id": "business-domain-coverage",
+      "type": "spec",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "requirements.0.text",
+          "message": "Requirement must contain SHALL or MUST keyword"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.1.text",
+          "message": "Requirement must contain SHALL or MUST keyword"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.2.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[2].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        }
+      ],
+      "durationMs": 43
+    },
+    {
+      "id": "dynamic-orchestration",
+      "type": "spec",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "requirements.1.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.2.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.3.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[1].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[2].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[3].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        }
+      ],
+      "durationMs": 18
+    },
+    {
+      "id": "governance-audit-hitl",
+      "type": "spec",
+      "valid": true,
+      "issues": [],
+      "durationMs": 12
+    },
+    {
+      "id": "integration-connectors",
+      "type": "spec",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "requirements.2.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.3.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[2].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[3].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        }
+      ],
+      "durationMs": 7
+    },
+    {
+      "id": "llm-gateway",
+      "type": "spec",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "requirements.3.text",
+          "message": "Requirement must contain SHALL or MUST keyword"
+        }
+      ],
+      "durationMs": 5
+    },
+    {
+      "id": "mcp-integration",
+      "type": "spec",
+      "valid": true,
+      "issues": [],
+      "durationMs": 2
+    },
+    {
+      "id": "skills-and-tools",
+      "type": "spec",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "requirements.3.text",
+          "message": "Requirement must contain SHALL or MUST keyword"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.3.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[3].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        }
+      ],
+      "durationMs": 8
+    },
+    {
+      "id": "workbench-task",
+      "type": "spec",
+      "valid": false,
+      "issues": [
+        {
+          "level": "ERROR",
+          "path": "requirements.4.text",
+          "message": "Requirement must contain SHALL or MUST keyword"
+        },
+        {
+          "level": "ERROR",
+          "path": "requirements.4.scenarios",
+          "message": "Requirement must have at least one scenario"
+        },
+        {
+          "level": "WARNING",
+          "path": "requirements[4].scenarios",
+          "message": "Requirement must have at least one scenario. Scenarios must use level-4 headers. Convert bullet lists into:\n#### Scenario: Short name\n- **WHEN** ...\n- **THEN** ...\n- **AND** ..."
+        }
+      ],
+      "durationMs": 3
+    }
+  ],
+  "summary": {
+    "totals": {
+      "items": 8,
+      "passed": 2,
+      "failed": 6
+    },
+    "byType": {
+      "spec": {
+        "items": 8,
+        "passed": 2,
+        "failed": 6
+      }
+    }
+  },
+  "version": "1.0"
+}
